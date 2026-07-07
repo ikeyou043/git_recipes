@@ -163,7 +163,7 @@ section:last-of-type > div p:last-child{
 }
 
 /* ========== responsive ========== */
-@media (max-width: 520px){
+@media (max-width: 300px){
   article{
     margin: 18px auto;
     padding: 18px 16px;
