@@ -40,6 +40,10 @@ h1{
   font-size: 28px;
   letter-spacing: .02em;
 }
+img{
+  max-width: 300px;
+  max-height: auto;
+}
 
 p{ margin: 10px 0; }
 
@@ -163,7 +167,7 @@ section:last-of-type > div p:last-child{
 }
 
 /* ========== responsive ========== */
-@media (max-width: 300px){
+@media (max-width: 520px){
   article{
     margin: 18px auto;
     padding: 18px 16px;
