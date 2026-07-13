@@ -40,6 +40,10 @@ h1{
   font-size: 28px;
   letter-spacing: .02em;
 }
+img{
+  max-width: 300px;
+  max-height: auto;
+}
 
 p{ margin: 10px 0; }
 
